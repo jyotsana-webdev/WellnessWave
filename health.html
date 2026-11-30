@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WellnessWave</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg" style="background-color: #e3f2fd;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img width="50px" src="logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/health.html">Health Tips</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact.html">Contact Us</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-primary" type="submit">Search</button>
+                </form>
+
+                <div class="mx-2">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Login</button>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">SignUp</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="loginModalLabel">Login</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Sign Up Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="signupModalLabel">SignUp</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="cexampleInputPassword1" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="cexampleInputPassword1">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Header Section -->
+    <header class="bg-success text-white text-center py-4">
+        <h1>💙 Health Care Tips for a Better Life</h1>
+        <p>Stay healthy with these expert tips and guidelines.</p>
+    </header>
+
+    <!-- Health Care Tips Section -->
+    <div class="container my-5">
+        <div class="row g-4">
+
+            <!-- Tip 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="diet.jpg" class="card-img-top" alt="Healthy Diet">
+                    <div class="card-body">
+                        <h5 class="card-title">🍎 Maintain a Balanced Diet</h5>
+                        <p class="card-text">Eat plenty of fruits, vegetables, and lean proteins. Avoid processed foods
+                            and excessive sugar intake.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="exercise.jpg" class="card-img-top" alt="Exercise Daily">
+                    <div class="card-body">
+                        <h5 class="card-title">🏃 Stay Physically Active</h5>
+                        <p class="card-text">Exercise for at least 30 minutes a day to improve heart health, build
+                            strength, and boost immunity.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="hydrate.jpg" class="card-img-top" alt="Stay Hydrated">
+                    <div class="card-body">
+                        <h5 class="card-title">💧 Drink Enough Water</h5>
+                        <p class="card-text">Aim for 8 glasses of water per day to keep your body hydrated and
+                            functioning properly.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="checkup.jpg" class="card-img-top" alt="Regular Checkups">
+                    <div class="card-body">
+                        <h5 class="card-title">🩺 Get Regular Checkups</h5>
+                        <p class="card-text">Visit your doctor for routine checkups and screenings to detect health
+                            issues early.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="sleep.jpg" class="card-img-top" alt="Sleep Well">
+                    <div class="card-body">
+                        <h5 class="card-title">😴 Get Enough Sleep</h5>
+                        <p class="card-text">Ensure 7-9 hours of quality sleep each night to improve mental and physical
+                            health.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="stressManage.jpg" class="card-img-top" alt="Manage Stress">
+                    <div class="card-body">
+                        <h5 class="card-title">🧘 Manage Stress</h5>
+                        <p class="card-text">Practice meditation, deep breathing, and relaxation techniques to maintain
+                            a peaceful mind.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 7 - Get Enough Sunlight -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="sunlight.jpg" class="card-img-top" alt="Sunlight">
+                    <div class="card-body">
+                        <h5 class="card-title">🌞 Get Enough Sunlight</h5>
+                        <p class="card-text">Expose yourself to natural sunlight for at least 15 minutes a day to boost
+                            vitamin D levels and improve mood.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 8 - Eat More Fiber -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="fiber-foods.jpg" class="card-img-top" alt="Fiber Foods">
+                    <div class="card-body">
+                        <h5 class="card-title">🥦 Eat More Fiber</h5>
+                        <p class="card-text">Increase fiber intake by eating whole grains, vegetables, and legumes to
+                            support digestion and heart health.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 9 - Practice Good Posture -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="posture.jpg" class="card-img-top" alt="Good Posture">
+                    <div class="card-body">
+                        <h5 class="card-title">🧍 Maintain Good Posture</h5>
+                        <p class="card-text">Practice good posture while sitting and standing to prevent back pain and
+                            improve overall body alignment.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 10 - Reduce Screen Time -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="screen-time.jpg" class="card-img-top" alt="Reduce Screen Time">
+                    <div class="card-body">
+                        <h5 class="card-title">📵 Reduce Screen Time</h5>
+                        <p class="card-text">Limit screen exposure to prevent eye strain, improve sleep, and enhance
+                            mental well-being.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 11 - Include Healthy Fats -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="healthy-fats.jpg" class="card-img-top" alt="Healthy Fats">
+                    <div class="card-body">
+                        <h5 class="card-title">🥑 Eat Healthy Fats</h5>
+                        <p class="card-text">Incorporate sources of healthy fats like avocados, nuts, and olive oil for
+                            better brain and heart health.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 12 - Practice Deep Breathing -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="deep-breathing.jpg" class="card-img-top" alt="Deep Breathing">
+                    <div class="card-body">
+                        <h5 class="card-title">🌬️ Practice Deep Breathing</h5>
+                        <p class="card-text">Try deep breathing exercises daily to reduce stress, improve lung capacity,
+                            and promote relaxation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 13 - Stay Socially Connected -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="social-connect.jpg" class="card-img-top" alt="Stay Socially Connected">
+                    <div class="card-body">
+                        <h5 class="card-title">👥 Stay Socially Connected</h5>
+                        <p class="card-text">Maintain strong social relationships to improve mental health and increase
+                            happiness.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 14 - Reduce Sugar Intake -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="reduce-sugar.jpg" class="card-img-top" alt="Reduce Sugar">
+                    <div class="card-body">
+                        <h5 class="card-title">🍬 Cut Down on Sugar</h5>
+                        <p class="card-text">Reduce sugar consumption to maintain healthy weight, stabilize energy
+                            levels, and prevent chronic diseases.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tip 15 - Prioritize Mental Health -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow-sm tip-card">
+                    <img src="mental-health.jpg" class="card-img-top" alt="Mental Health">
+                    <div class="card-body">
+                        <h5 class="card-title">🧠 Take Care of Your Mental Health</h5>
+                        <p class="card-text">Practice mindfulness, meditation, and self-care to maintain a positive
+                            mindset and emotional well-being.</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>🏥 About Us</h3>
+                <p>We are dedicated to spreading health awareness and providing expert medical guidance to ensure a
+                    healthier community.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>🔗 Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="about.html">📖 About Us</a></li>
+                    <li><a href="blog.html">📝 Health Blog</a></li>
+                    <li><a href="faq.html">❓ FAQs</a></li>
+                    <li><a href="tips.html">💡 Health Tips</a></li>
+                    <li><a href="contact.html">📞 Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>📩 Subscribe to Our Newsletter</h3>
+                <input type="email" id="newsletterEmail" placeholder="Enter your email">
+                <button onclick="subscribeNewsletter()">Subscribe</button>
+                <p id="subscriptionMessage"></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>🌍 Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com"><img src="facebook.png" alt="Facebook"></a>
+                    <a href="https://www.twitter.com"><img src="twitter.png" alt="Twitter"></a>
+                    <a href="https://www.instagram.com"><img src="instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com"><img src="linkedin.png" alt="LinkedIn"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 WellnessWave | Stay Healthy, Stay Happy!</p>
+            <button onclick="scrollToTop()" class="scroll-top">⬆ Back to Top</button>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script1.js"></script>
+</body>
+
+</html>

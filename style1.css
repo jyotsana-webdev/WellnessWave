@@ -1,0 +1,638 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and font settings */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+/* General Navbar Styling */
+.navbar {
+    background-color: #e3f2fd; /* Light blue background */
+    padding: 15px 20px;
+    transition: background-color 0.3s ease; /* Smooth background color transition */
+}
+
+.navbar:hover {
+    background-color: #cce7ff; /* Darker blue on hover */
+}
+
+/* Circular logo styling */
+.navbar-brand img {
+    width: 50px; /* Adjust the size of the logo */
+    height: 50px; /* Ensure the height matches the width to make it circular */
+    border-radius: 50%; /* This makes the image circular */
+    object-fit: cover; /* Ensures the image covers the circular area without distortion */
+}
+
+
+.navbar-brand:hover img {
+    transform: rotate(360deg); /* Rotate logo on hover */
+}
+
+.navbar-toggler {
+    border: none;
+    background-color: #0056b3;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-toggler-icon {
+    background-color: white;
+}
+
+/* Navbar Links Styling */
+.nav-link {
+    color: #0056b3 !important; /* Blue color for links */
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 10px 15px;
+    font-size: 1rem;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease, background-color 0.3s ease; /* Smooth color transition */
+}
+
+/* Interactive Hover Effects on Links */
+.nav-link::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #0056b3;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+}
+
+.nav-link:hover {
+    color: #004085 !important;
+    background-color: #cce7ff; /* Light blue background on hover */
+}
+
+.nav-link:hover::before {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+/* Navbar Items */
+.navbar-nav .nav-item {
+    margin-right: 15px;
+}
+
+/* Search Form Styling */
+.form-control {
+    border-radius: 20px;
+    padding: 10px;
+    border: 1px solid #007bff;
+    transition: border-color 0.3s ease; /* Smooth border color transition */
+}
+
+.form-control:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+}
+
+/* Button Styling */
+.btn-outline-success {
+    border-color: #007bff;
+    color: #007bff;
+    border-radius: 20px;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+/* Hover Effects for the Button */
+.btn-outline-success::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background-color: #007bff;
+    transition: width 0.4s ease, height 0.4s ease, top 0.4s ease, left 0.4s ease;
+    border-radius: 50%;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+}
+
+.btn-outline-success:hover::before {
+    width: 0;
+    height: 0;
+    top: 50%;
+    left: 50%;
+}
+
+.btn-outline-success:hover {
+    color: white;
+    border-color: #0056b3;
+}
+
+.btn-outline-success span {
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .navbar-collapse {
+        background-color: #e3f2fd;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .form-control {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-nav {
+        margin-top: 10px;
+    }
+
+    .navbar-brand img {
+        width: 40px;
+    }
+}
+
+
+/* Carousel Styling */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carousel-caption h2 {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    color: white;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #007bff;
+}
+
+
+
+/* Modal Styles */
+.modal-content {
+    border-radius: 10px;
+}
+
+.modal-header {
+    background-color: #007bff;
+    color: white;
+}
+
+.modal-footer {
+    background-color: #f1f1f1;
+}
+
+/* Form and Button Styling */
+.form-label {
+    font-size: 1.1rem;
+   
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.btn-outline-success {
+    border-radius: 8px;
+}
+
+
+/* Card Styling for Doctor Profiles */
+.card-text {
+    font-size: 1rem;
+    color: #555;
+}
+
+.card .icon-link {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.card .icon-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.card-img-top {
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Doctor Profiles Section */
+.row.mb-2 .col-md-6 {
+    margin-bottom: 20px;
+}
+
+.row.mb-2 .col-md-6 .row {
+    border: 1px solid #e3f2fd;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Container Styling */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #0275d8;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Featured Articles */
+.card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #0275d8;
+    border: none;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #025aa5;
+}
+
+/* Success Stories */
+blockquote {
+    background: #e3f2fd;
+    padding: 20px;
+    border-left: 5px solid #0275d8;
+    font-style: italic;
+    transition: background 0.3s;
+}
+
+blockquote:hover {
+    background: #bbdefb;
+}
+
+.blockquote-footer {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Health Quiz */
+.btn-success {
+    background-color: #28a745;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+
+/* Featurette Section */
+.featurette {
+    margin-bottom: 3rem;
+}
+
+.featurette-heading {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #343a40;
+    margin-bottom: 1.5rem;
+}
+
+.featurette-heading span {
+    color: #6c757d;
+}
+
+.featurette img {
+    transition: transform 0.3s ease;
+}
+
+.featurette img:hover {
+    transform: scale(1.05);
+}
+
+/* Row Featurette Styling */
+.row.featurette {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.featurette .col-md-7 {
+    padding-right: 2rem;
+}
+
+.featurette .col-md-5 {
+    padding-left: 2rem;
+}
+
+.featurette .lead {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: #495057;
+}
+
+/* Hover Effects on Features */
+.featurette .featurette-image {
+    border-radius: 10px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.featurette .featurette-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-top: 20px;
+}
+
+/* Hospitals Section Styling */
+.hospitals {
+    background-color: #fff;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hospitals p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* List Styling */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    margin: 10px 0;
+}
+
+a {
+    font-size: 1.2em;
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover Effects */
+a:hover {
+    color: #ff6347; /* Change color to tomato on hover */
+    transform: translateX(5px); /* Slight shift on hover */
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .hospitals {
+        padding: 20px;
+        margin: 15px;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    a {
+        font-size: 1.1em;
+    }
+}
+
+
+footer {
+    background: #3b3e3d;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section ul {
+    font-size: 14px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 5px 0;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+input[type="email"] {
+    padding: 8px;
+    width: 70%;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #004d40;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #002f28;
+}
+
+.social-icons a img {
+    width: 30px;
+    margin: 5px;
+    transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    background:  #262c34;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.scroll-top {
+    background: white;
+    color: #00796b;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.scroll-top:hover {
+    background: #f1f1f1;
+}
+
+/* Back to top link */
+.float-end {
+    text-align: right;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .featurette-heading {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .featurette img {
+        width: 100%;
+        height: auto;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.8rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 1rem;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    .carousel-item img {
+        height: 400px;
+    }
+}

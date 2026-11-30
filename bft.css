@@ -1,0 +1,82 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    background: #fff;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* Headings */
+h1 {
+    font-size: 28px;
+    color: #00796b;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 22px;
+    color: #333;
+    cursor: pointer;
+    border-bottom: 2px solid #00796b;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Blog, FAQ, and Tips Sections */
+.blog-post, .faq-item, .tip {
+    background: #e3f2fd;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #00796b;
+    border-radius: 5px;
+}
+
+/* Read More Button */
+.read-more-btn {
+    background: #00796b;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.read-more-btn:hover {
+    background: #004d40;
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    background: #00796b;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: background 0.3s ease-in-out;
+}
+
+.back-btn:hover {
+    background: #004d40;
+}
+
+/* Hidden Content */
+.hidden {
+    display: none;
+}

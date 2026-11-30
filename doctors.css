@@ -1,0 +1,138 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    background: #fff;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+/* Doctor Image */
+.doctor-profile-img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Image Hover Effect */
+.doctor-profile-img:hover {
+    transform: scale(1.05);
+}
+
+/* Heading Styling */
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #00695c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #00796b;
+    border-bottom: 2px solid #00796b;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin: 20px 0;
+}
+
+h3 {
+    font-size: 20px;
+    color: #333;
+    margin-top: 15px;
+}
+
+/* List Styling */
+ul {
+    list-style: none;
+    padding-left: 15px;
+}
+
+ul li {
+    padding: 8px 0;
+    font-size: 16px;
+    position: relative;
+}
+
+/* List Icons */
+ul li::before {
+    content: "✔";
+    color: #00796b;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+
+/* Blockquote (Patient Reviews) */
+blockquote {
+    font-style: italic;
+    background: #e3f2fd;
+    padding: 15px;
+    border-left: 5px solid #00796b;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+/* Back Button Styling */
+.back-btn {
+    display: inline-block;
+    background: #00796b;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: background 0.3s ease-in-out;
+}
+
+/* Back Button Hover Effect */
+.back-btn:hover {
+    background: #004d40;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+}

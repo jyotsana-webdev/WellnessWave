@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WellnessWave</title>
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg" style="background-color: #e3f2fd;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img width="50px" src="logo.png" alt="Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/health.html">Health Tips</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact.html">Contact Us</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-primary" type="submit">Search</button>
+                </form>
+
+                <div class="mx-2">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Login</button>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#signupModal">SignUp</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="loginModalLabel">Login</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Sign Up Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="signupModalLabel">SignUp</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="cexampleInputPassword1" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="cexampleInputPassword1">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="slide1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Welcome to WellnessWave</h2>
+                        <p>Empowering Your Path to Wellness</p>
+                        <button class="btn btn-primary" onclick="location.href='blog.html'">Health Blog</button>
+                        <button class="btn btn-danger" onclick="location.href='faq.html'">FAQs</button>
+                        <button class="btn btn-success" onclick="location.href='tips.html'">Health Tips</button>
+
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="slide2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Transform Your Health with WellnessWave</h2>
+                        <p>Empowering Your Path to Wellness</p>
+                        <button class="btn btn-primary">Health Blog</button>
+                        <button class="btn btn-danger">FAQs</button>
+                        <button class="btn btn-success">Health Tips</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="slide3.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Stay Energized, Stay Well with WellnessWave</h2>
+                        <p>Empowering Your Path to Wellness</p>
+                        <button class="btn btn-primary">Health Blog</button>
+                        <button class="btn btn-danger">FAQs</button>
+                        <button class="btn btn-success">Health Tips</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="container my-4">
+        <h2 class="text-center mb-4">Meet Our Expert Doctors</h2>
+        <div class="row mb-2">
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0"> Dr. Naresh Trehan, MD - Cardiologist</h3>
+                        <div class="mb-1 text-body-secondary">Nov 12</div>
+                        <p class="card-text mb-auto"> With a specialization in cardiology, Dr. Naresh is committed
+                            to providing expert care for
+                            patients with heart disease, hypertension, and other cardiovascular conditions.
+                        </p>
+                        <a href="doctor-naresh.html" class="text-primary">Read More</a>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="320" src="doc-naresh.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Aakriti Mehra, MD - Dermatologist</h3>
+                        <div class="mb-1 text-body-secondary">Nov 11</div>
+                        <p class="mb-auto">Dr. Mehra is a board-certified dermatologist with a focus on skin cancer
+                            prevention, acne treatment,
+                            and cosmetic dermatology.</p>
+
+                        <a href="doctor-aakriti.html" class="text-primary">Read More</a>
+
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="320" src="doc-aakriti.jpg" alt="" srcset="">
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Jaspeet Sran, DO - Orthopedic Surgeon</h3>
+                        <div class="mb-1 text-body-secondary"></div>
+                        <p class="card-text mb-auto">Dr. Sran is a highly skilled orthopedic surgeon specializing
+                            in
+                            musculoskeletal injuries, joint replacement surgery, and sports medicine.
+                        </p>
+
+                        <a href="doctor-jaspeet.html" class="text-primary">Read More</a>
+
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-jaspeet.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Deepa Sharma, MD - Pediatrician</h3>
+                        <div class="mb-1 text-body-secondary">Nov 11</div>
+                        <p class="mb-auto">Dr. Sharma is a compassionate pediatrician with a focus on the health and
+                            development of children from birth through adolescence. </p>
+
+                        <a href="doctor-deepa.html" class="text-primary">Read More</a>
+
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-deepa.jpg" alt="" srcset="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Rohit Kapoor, MD - Neurologist</h3>
+                        <p class="card-text mb-auto">Dr. Kapoor is a renowned neurologist specializing in the diagnosis
+                            and treatment of neurological disorders, including epilepsy, stroke, and Parkinson’s
+                            disease.</p>
+                        <a href="doctor-rohit.html" class="text-primary">Read More</a>
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-rohit.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Anjali Verma, MD - Endocrinologist</h3>
+                        <p class="card-text mb-auto">Dr. Verma is a leading endocrinologist specializing in diabetes
+                            management, thyroid disorders, and hormonal imbalances.</p>
+                        <a href="doctor-anjali.html" class="text-primary">Read More</a>
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-anjali.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Karan Malhotra, MD - Oncologist</h3>
+                        <p class="card-text mb-auto">Dr. Malhotra is a highly experienced oncologist specializing in
+                            cancer treatment, chemotherapy, and radiation therapy.</p>
+                        <a href="doctor-karan.html" class="text-primary">Read More</a>
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-karan.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div
+                    class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+                    <div class="col p-4 d-flex flex-column position-static">
+                        <strong class="d-inline-block mb-2 text-success">Our Doctors</strong>
+                        <h3 class="mb-0">Dr. Simran Kaur, MD - Psychiatrist</h3>
+                        <p class="card-text mb-auto">Dr. Kaur is a compassionate psychiatrist specializing in mental
+                            health, depression, anxiety, and psychiatric therapy.</p>
+                        <a href="doctor-simran.html" class="text-primary">Read More</a>
+                    </div>
+                    <div class="col-auto d-none d-lg-block">
+                        <img class="bd-placeholder-img" width="330" height="350" src="doc-simran.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Featured Health Articles -->
+    <div class="container my-5">
+        <h2 class="text-center">Featured Health Articles</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="article1.jpg" class="card-img-top" alt="Health Article 1">
+                    <div class="card-body">
+                        <h5 class="card-title">5 Tips for a Healthy Lifestyle</h5>
+                        <p class="card-text">Discover simple ways to improve your daily routine for better health.</p>
+                        <a href="article1.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="article2.jpg" class="card-img-top" alt="Health Article 2">
+                    <div class="card-body">
+                        <h5 class="card-title">How to Boost Your Immune System</h5>
+                        <p class="card-text">Learn about the best foods and habits to strengthen your immunity.</p>
+                        <a href="article2.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="article3.jpg" class="card-img-top" alt="Health Article 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Managing Stress for a Healthier Life</h5>
+                        <p class="card-text">Find out how stress impacts your body and effective ways to manage it.</p>
+                        <a href="article3.html" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Stories -->
+    <div class="container my-5">
+        <h2 class="text-center">Success Stories</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>“I followed the health tips from WellnessWave, and my lifestyle has completely changed!”</p>
+                    <footer class="blockquote-footer">Rahul Sharma</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>“Thanks to the expert advice, my stress levels have reduced, and I feel healthier.”</p>
+                    <footer class="blockquote-footer">Meera Kapoor</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>“The personalized diet plan helped me lose weight and feel more energetic!”</p>
+                    <footer class="blockquote-footer">Anita Verma</footer>
+                </blockquote>
+            </div>
+            <div class="col-md-6">
+                <blockquote class="blockquote">
+                    <p>“With the WellnessWave guidance, I have improved my sleep and overall well-being.”</p>
+                    <footer class="blockquote-footer">Siddharth Menon</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <!-- Health Quiz -->
+    <div class="container my-5">
+        <h2 class="text-center">Take a Quick Health Quiz</h2>
+        <p class="text-center">Answer a few questions and get personalized health tips!</p>
+        <button class="btn btn-success d-block mx-auto" onclick="location.href='quiz.html'">Start Quiz</button>
+    </div>
+
+    <!-- website links -->
+    <section class="hospitals">
+        <h2>Important Indian Hospitals & Health Resources</h2>
+        <p>Here are some trusted Indian hospitals and healthcare providers to help you when you need assistance:</p>
+        
+        <ul>
+            <li><a href="https://www.apollohospitals.com" target="_blank">Apollo Hospitals</a></li>
+            <li><a href="https://www.aiims.edu" target="_blank">All India Institute of Medical Sciences (AIIMS)</a></li>
+            <li><a href="https://www.cherianhospital.com" target="_blank">Dr. K. M. Cherian's Heart Foundation</a></li>
+            <li><a href="https://www.medanta.org" target="_blank">Medanta - The Medicity</a></li>
+            <li><a href="https://www.manipalhospitals.com" target="_blank">Manipal Hospitals</a></li>
+            <li><a href="https://www.narayanahealth.org" target="_blank">Narayana Health</a></li>
+            <li><a href="https://www.maxhealthcare.in" target="_blank">Max Healthcare</a></li>
+            <li><a href="https://www.sriramhospitals.com" target="_blank">Sri Ramachandra Hospital</a></li>
+            <li><a href="https://www.kokilabenhospital.com" target="_blank">Kokilaben Dhirubhai Ambani Hospital</a></li>
+            <li><a href="https://www.wockhardthospitals.com" target="_blank">Wockhardt Hospitals</a></li>
+        </ul>
+    </section>
+
+
+    <li>
+        <hr class="dropdown-divider">
+    </li>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>🏥 About Us</h3>
+                <p>We are dedicated to spreading health awareness and providing expert medical guidance to ensure a
+                    healthier community.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>🔗 Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="about.html">📖 About Us</a></li>
+                    <li><a href="blog.html">📝 Health Blog</a></li>
+                    <li><a href="faq.html">❓ FAQs</a></li>
+                    <li><a href="tips.html">💡 Health Tips</a></li>
+                    <li><a href="contact.html">📞 Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>📩 Subscribe to Our Newsletter</h3>
+                <input type="email" id="newsletterEmail" placeholder="Enter your email">
+                <button onclick="subscribeNewsletter()">Subscribe</button>
+                <p id="subscriptionMessage"></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>🌍 Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com"><img src="facebook.png" alt="Facebook"></a>
+                    <a href="https://www.twitter.com"><img src="twitter.png" alt="Twitter"></a>
+                    <a href="https://www.instagram.com"><img src="instagram.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com"><img src="linkedin.png" alt="LinkedIn"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 WellnessWave | Stay Healthy, Stay Happy!</p>
+            <button onclick="scrollToTop()" class="scroll-top">⬆ Back to Top</button>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+        </script>
+    <script src="script1.js"></script>
+
+</body>
+</html>
